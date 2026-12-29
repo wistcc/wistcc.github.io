@@ -8,7 +8,7 @@ last_modified_at: 2024-5-12
 
 If you're anything like my wife and me, then you know the thrill of diving deep into the Netflix catalog, debating over the best shows and movies, and occasionally engaging in friendly competitions to prove who's the true Netflix guru. It was during one of these heated debates that the idea for Gameflix was born – a game that combines our love for Netflix with a bit of friendly competition.
 
-<a href="gameglix.app">Guess Netflix Shows!</a>
+<a href="https://gameflix.app">Guess Netflix Shows!</a>
 
 Picture this: You and your partner, cozying up on the couch, remote in hand, ready to embark on a journey of Netflix discovery. But this time, there's a twist. Instead of mindlessly scrolling through titles, you're about to test your Netflix knowledge in a whole new way – with Gameflix.
 

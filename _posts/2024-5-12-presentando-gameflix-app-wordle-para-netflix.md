@@ -9,7 +9,7 @@ alt_url: /gameflix/
 
 Si eres como mi esposa y yo, sabes la emoción de meterse a fondo en el catálogo de Netflix, debatir sobre los mejores shows y películas, y de vez en cuando hacer competencias amistosas para probar quién es el verdadero gurú de Netflix. Fue durante uno de esos debates acalorados que nació la idea de Gameflix – un juego que combina nuestro amor por Netflix con un poco de competencia amistosa.
 
-<a href="gameglix.app">¡Adivina shows de Netflix!</a>
+<a href="https://gameflix.app">¡Adivina shows de Netflix!</a>
 
 Imagina esto: tú y tu pareja, acomodados en el sofá, con el control remoto en la mano, listos para emprender un viaje de descubrimiento en Netflix. Pero esta vez hay un giro. En lugar de pasar por los títulos sin pensar, vas a poner a prueba tu conocimiento de Netflix de una forma completamente nueva, con Gameflix.
 
