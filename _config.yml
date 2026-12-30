@@ -210,6 +210,14 @@ defaults:
       path: "kasso-crm"
     values:
       sitemap: false
+  - scope:
+      path: "r/wj-d125895f"
+    values:
+      sitemap: false
+  - scope:
+      path: "r/wj-recorrido-9ce19e0a"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
